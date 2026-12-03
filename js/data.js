@@ -76,6 +76,15 @@ const KTU_DATA = {
       icon: "apartment",
       coursesCount: "41 Subjects",
       schemes: ["2024", "2019"]
+    },
+    {
+      id: "BCA",
+      name: "BCA",
+      shortName: "BCA",
+      code: "BCA",
+      icon: "computer",
+      coursesCount: "Question Papers",
+      schemes: ["2024", "2019"]
     }
   ],
 
@@ -94,12 +103,14 @@ const KTU_DATA = {
       "AD": "1dvWyFSLbeWmR01ANQuH02ewlGmRQTxDG",
       "CS": "1PJ0FoaX8jVNxi4ajbZ0Q6R8Ju4RwGg6-",
       "EC": "1q2t8_Y_bYsbY0ll_adrgsynt7yWnP_e3",
-      "ME": "1JinSE08ARrwEdAbor4_K6Ta7yelB5WU0"
+      "ME": "1JinSE08ARrwEdAbor4_K6Ta7yelB5WU0",
+      "BCA": "1-j0_kvt7gCN3qmZ9aAB7lZdFY9YiKAOy"
     },
     "2019": {
       "CS": "18kBRI1Ino-gVCSrsQmB5dJQGfwhIxAsv",
       "EC": "16-6dN_9YbjfSHJXICwYKfXHkz05_nmNm",
-      "ME": "18aB0440S7A6gUTk4eixAQes7wJJHt0FS"
+      "ME": "18aB0440S7A6gUTk4eixAQes7wJJHt0FS",
+      "BCA": "1-j0_kvt7gCN3qmZ9aAB7lZdFY9YiKAOy"
     }
   },
 

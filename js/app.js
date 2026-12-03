@@ -20,7 +20,7 @@ class KTUPortalApp {
     const rawTab = urlParams.get('tab');
 
     const validSchemes = ['2024', '2019'];
-    const validBranches = ['CS', 'AD', 'EC', 'EE', 'ME', 'CE'];
+    const validBranches = ['CS', 'AD', 'EC', 'EE', 'ME', 'CE', 'BCA'];
     const validSemesters = ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8'];
     const validTabs = ['pyqs', 'notes', 'syllabus', 'saved'];
 
